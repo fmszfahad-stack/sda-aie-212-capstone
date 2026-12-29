@@ -1,0 +1,23 @@
+{
+  "image": "examples/clear-road-false-positive.jpg",
+  "checkpoint_sha256": "42a6fb1f76fec6ddd8c2ba87e3b5cd492ebebe90802ce35224e250db238d1fbf",
+  "count": 1,
+  "image_pixel_coverage_pct": 0.14211998456790123,
+  "detections": [
+    {
+      "class_name": "pothole",
+      "confidence": 0.21397016942501068,
+      "box_xyxy": [
+        2181.227294921875,
+        893.9384765625,
+        2268.9033203125,
+        1076.178955078125
+      ]
+    }
+  ],
+  "operating_point": {
+    "confidence": 0.15,
+    "nms": 0.6
+  },
+  "overlay": "examples/clear-road-false-positive-prediction.jpg"
+}

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#182b25">
+    <title>RoadCheck AI</title>
+  </head>
+  <body>
+    <header>
+      <div class="brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 36 36" fill="none"><path d="M8 28 14 8h8l6 20" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 12v4m0 4v4" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></span><span>RoadCheck <strong>AI</strong></span></div>
+      <span class="course">SDAIA Academy <span> / </span> SDA-AIE-212</span>
+    </header>
+    <main>
+      <section class="intro">
+        <div><p class="eyebrow">Computer vision · Road inspection</p>
+        <h1>See the road<br class="desktop-break"> in greater detail.</h1>
+        <p>Upload a road photograph to identify and segment visible potholes using our fine-tuned YOLO11n model.</p></div>
+        <div id="model-state" class="notice" role="status">Checking trained model availability…</div>
+      </section>
+      <section class="workflow" aria-label="Image analysis">
+        <div class="upload-card">
+          <h2>Road photograph</h2>
+          <label id="drop-zone" for="photo">
+            <span class="upload-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 16V4m-5 5 5-5 5 5M5 16v3a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <strong>Drop a road image here</strong>
+            <span>JPG or PNG · up to 15 MB</span>
+            <span class="browse">Browse files</span>
+            <input type="file" id="photo" accept="image/jpeg,image/png" aria-label="Choose a road photograph">
+          </label>
+          <p id="filename" class="filename">No image selected</p>
+          <div class="actions">
+            <button id="analyze" disabled>Analyze image</button>
+            <button id="reset" class="secondary" disabled>Reset</button>
+          </div>
+          <p id="status" role="status" aria-live="polite" class="status">Choose an image to start.</p>
+          <p class="privacy"><span aria-hidden="true">●</span> Images stay on this device.</p>
+        </div>
+        <div class="results-card">
+          <div class="result-heading"><h2>Inspection results</h2><button id="download" class="secondary" disabled>Download result</button></div>
+          <div class="images">
+            <figure><figcaption>Original</figcaption><div class="image-panel"><span id="original-placeholder">Your photo</span><canvas id="original" hidden></canvas></div></figure>
+            <figure><figcaption><span class="mask-key"></span> Segmentation overlay</figcaption><div class="image-panel"><span id="result-placeholder">Detection preview</span><canvas id="result" hidden></canvas></div></figure>
+          </div>
+          <div class="metrics">
+            <div><span>Predicted potholes</span><strong id="count">—</strong></div>
+            <div><span>Image coverage</span><strong id="coverage">—</strong></div>
+            <div><span>Inference time</span><strong id="duration">—</strong></div>
+          </div>
+          <div class="options"><label><input id="show-masks" type="checkbox" checked disabled> Show masks</label><label><input id="show-boxes" type="checkbox" checked disabled> Show boxes</label></div>
+          <h3 id="detection-heading" hidden>Detection confidence</h3><ol id="detections"></ol>
+        </div>
+      </section>
+      <aside>
+        <h2>Model limitations</h2>
+        <p>Predictions can miss potholes or mistake road markings, shadows and vegetation for defects. Model 1 produced false detections in 15 of 19 verified pothole-free test photos. Image coverage measures the union of predicted mask pixels. It cannot establish pothole dimensions, depth or road safety. Human inspection is required.</p>
+      </aside>
+    </main>
+    <footer>Dataset: <a href="https://universe.roboflow.com/potdet/pothole-detection-o4ys9/dataset/2">pothole-detection v2 by potdet</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a><br>RoadCheck AI · <a href="https://github.com/fmszfahad-stack/sda-aie-212-capstone">Source code and checkpoints</a> · <a href="./licenses/index.html">Licenses and attribution</a></footer>
+    <script type="module" src="/src/app.js"></script>
+  </body>
+</html>

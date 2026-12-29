@@ -1,0 +1,20 @@
+{
+  "checks": [
+    {
+      "image": "road-01.png",
+      "count": 1,
+      "expected_count": 1,
+      "coverage_pct": 1.89501953125,
+      "matched": true
+    },
+    {
+      "image": "road-08.png",
+      "count": 0,
+      "expected_count": 0,
+      "coverage_pct": 0.0,
+      "matched": true
+    }
+  ],
+  "invalid_rejected": true,
+  "zero_detection_tested": true
+}

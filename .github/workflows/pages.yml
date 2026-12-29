@@ -1,0 +1,56 @@
+name: Deploy RoadCheck AI to GitHub Pages
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: roadcheck-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - uses: actions/checkout@v6
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 11.25.0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/configure-pages@v5
+      - name: Install, verify and build
+        working-directory: web
+        run: |
+          pnpm install --frozen-lockfile
+          pnpm test
+          echo '76acb0aaaac024a75b1320d62fad260379a550b82a173dfd9b11fbe57d833982  public/models/model.onnx' | sha256sum --check
+          pnpm build
+          test -f dist/models/model.onnx
+          test -f dist/models/metadata.json
+          test -f dist/runtime/ort-wasm-simd-threaded.wasm
+          test -f dist/runtime/ort-wasm-simd-threaded.mjs
+          test -f dist/licenses/roadcheck-AGPL-3.0.txt
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: web/dist
+  deploy:
+    runs-on: ubuntu-latest
+    needs: build
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4

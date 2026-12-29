@@ -1,0 +1,26 @@
+[
+  {
+    "file": "models/experiment-2/best.pt",
+    "original_sha256": "31fafd471efade1f973a295fb4ffd2100f63e0d0890a9eef92cf076b7e2db0f4",
+    "public_sha256": "7fd1fb0ff1e1447105390b22db71c1a495bf65504e24c334921ebd58c966ca2c",
+    "changes": "Three training path metadata strings changed to relative paths; every other ZIP entry byte-identical."
+  },
+  {
+    "file": "models/experiment-3/best.pt",
+    "original_sha256": "4f74f44f57c0333495fd8a54ab2ce65048a81fb971787d0a12058a99cb36e262",
+    "public_sha256": "d3433d98978931b39ca50c28e4d8305c9947a98375b0e6e4b32e09b8a9f28aa5",
+    "changes": "Three training path metadata strings changed to relative paths; every other ZIP entry byte-identical."
+  },
+  {
+    "file": "models/model1/best.pt",
+    "original_sha256": "42a6fb1f76fec6ddd8c2ba87e3b5cd492ebebe90802ce35224e250db238d1fbf",
+    "public_sha256": "bb5039d4a9a124c5fcd15a8349478c10fabd1234e64ce3ad7f74591c5e326bc8",
+    "changes": "Three training path metadata strings changed to relative paths; every other ZIP entry byte-identical."
+  },
+  {
+    "file": "web/public/models/model.onnx",
+    "original_sha256": "5c24db860978b36deb40c32a3e0e4ea8c9f956bfd900c6701efd20989fa31d69",
+    "public_sha256": "76acb0aaaac024a75b1320d62fad260379a550b82a173dfd9b11fbe57d833982",
+    "changes": "Description metadata only; entire graph and initializers identical."
+  }
+]

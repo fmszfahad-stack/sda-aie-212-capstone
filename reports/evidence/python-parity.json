@@ -1,0 +1,20 @@
+{
+  "python_postprocessing_parity_passed": true,
+  "images": 8,
+  "warmups": 3,
+  "device": "CPU",
+  "timing_ms": {
+    "pytorch_ms": {
+      "p50": 103.17845000463421,
+      "p95": 389.20471999845176
+    },
+    "onnx_ms": {
+      "p50": 81.324400001904,
+      "p95": 379.04830000225047
+    }
+  },
+  "onnx_bytes": 11582870,
+  "checkpoint_sha256": "42a6fb1f76fec6ddd8c2ba87e3b5cd492ebebe90802ce35224e250db238d1fbf",
+  "model_sha256": "5c24db860978b36deb40c32a3e0e4ea8c9f956bfd900c6701efd20989fa31d69",
+  "scope": "Original local eight-image consistency test. Private image-level fixtures are omitted."
+}

@@ -1,0 +1,20 @@
+{
+  "manifest_sha256": "52d68a058d3dbf478405db0ce9f84d8373fd8050c4e1d42df9e41dd0025e71cc",
+  "weights": "yolo11n-seg.pt",
+  "seed": 212,
+  "config": {
+    "size": 640,
+    "batch": 8,
+    "epochs": 20,
+    "patience": 5,
+    "confidence_candidates": [
+      0.15,
+      0.25,
+      0.35,
+      0.5
+    ],
+    "nms": 0.6,
+    "match_iou": 0.5
+  },
+  "ultralytics_version": "8.3.159"
+}

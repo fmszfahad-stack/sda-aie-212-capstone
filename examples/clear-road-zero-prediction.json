@@ -1,0 +1,12 @@
+{
+  "image": "examples/clear-road-zero.jpg",
+  "checkpoint_sha256": "42a6fb1f76fec6ddd8c2ba87e3b5cd492ebebe90802ce35224e250db238d1fbf",
+  "count": 0,
+  "image_pixel_coverage_pct": 0.0,
+  "detections": [],
+  "operating_point": {
+    "confidence": 0.15,
+    "nms": 0.6
+  },
+  "overlay": "examples/clear-road-zero-prediction.jpg"
+}

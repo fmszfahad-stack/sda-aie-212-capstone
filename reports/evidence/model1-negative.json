@@ -1,0 +1,24 @@
+{
+  "metrics": {
+    "images": 19,
+    "tp": 0,
+    "fp": 35,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": null,
+    "mask_f1": 0.0,
+    "mean_image_mask_iou": 0.0,
+    "iou_images": 15,
+    "empty_empty": 4,
+    "coverage_mae_pp": 2.066235557789149,
+    "negative_images": 19,
+    "negative_images_with_false_positives": 15,
+    "negative_image_false_positive_rate": 0.7894736842105263
+  },
+  "operating_point": {
+    "confidence": 0.15,
+    "nms": 0.6
+  },
+  "checkpoint_sha256": "42a6fb1f76fec6ddd8c2ba87e3b5cd492ebebe90802ce35224e250db238d1fbf",
+  "negative_manifest_sha256": "2da58298828c993d57f0c99bf2193d88364836cdbcaced5c1cb75fa971c9738c"
+}

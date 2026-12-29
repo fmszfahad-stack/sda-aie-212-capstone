@@ -1,0 +1,14 @@
+seed: 212
+dataset:
+  source: potdet/pothole-detection-o4ys9
+  version: 2
+  format: COCO or YOLO polygon segmentation
+  near_duplicate_distance: 5
+yolo:
+  size: 640
+  batch: 8
+  epochs: 20
+  patience: 5
+  confidence_candidates: [0.15, 0.25, 0.35, 0.5]
+  nms: 0.6
+  match_iou: 0.5

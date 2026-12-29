@@ -1,0 +1,13 @@
+# Photograph and prediction attribution
+
+The public examples are real photographs. The collection contains an externally sourced demonstration photo and two individually licensed copies from the independent clear-road evaluation, provided to exercise the saved model without retraining. The licensing terms for each input and its adapted overlay are listed below.
+
+| Public files | Original, author and modifications |
+|---|---|
+| `pothole-road.jpg`, `pothole-road-prediction.jpg` | [Potholes in Bengaluru road.jpg](https://commons.wikimedia.org/wiki/File:Potholes_in_Bengaluru_road.jpg), photographer [Mallikarjunasj](https://commons.wikimedia.org/wiki/User:Mallikarjunasj), 24 July 2025, self-published own work under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The public 960 × 1275-pixel rendition was EXIF-oriented, metadata removed and saved as JPEG. The prediction adds Model 1 masks, boxes and confidence labels and is saved as JPEG. Both example derivatives are released under CC0. Selected after model selection as an illustrative road input without annotated mask reference. |
+| `clear-road-false-positive.jpg`, `clear-road-false-positive-prediction.jpg` | HRP4K source file [30001.jpg](https://huggingface.co/datasets/ashmeera/hrp4k-yolo/resolve/4968c1e85e8110ac9aa2ee04265ca4f4012c1d9b/images/test/30001.jpg). Original image copied unchanged and renamed; the prediction adds masks, boxes and confidence labels and is saved as JPEG. |
+| `clear-road-zero.jpg`, `clear-road-zero-prediction.jpg` | HRP4K source file [30272.jpg](https://huggingface.co/datasets/ashmeera/hrp4k-yolo/resolve/4968c1e85e8110ac9aa2ee04265ca4f4012c1d9b/images/test/30272.jpg). Original image copied unchanged and renamed; the zero-detection output is saved as JPEG. |
+
+HRP4K by Hanshen Chen, Zhoulin Tu, Yu Zhao and Jianfeng Ye, [original dataset v1.01](https://doi.org/10.5281/zenodo.21941931), dataset paper https://doi.org/10.1038/s41597-026-07317-w. The two clear-road images were previously part of the 19-image separate evaluation set, with empty source annotations and individual visual verification. The downloaded originals are byte-identical to the checked images. The source URLs refer to the [pinned YOLO mirror](https://huggingface.co/datasets/ashmeera/hrp4k-yolo/tree/4968c1e85e8110ac9aa2ee04265ca4f4012c1d9b).
+
+The HRP4K input photos and their adapted overlays remain [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Example outputs report model predictions. The Bengaluru road region is visibly segmented but not independently annotated for mask evaluation. No implied endorsement by any photographer or dataset creator.

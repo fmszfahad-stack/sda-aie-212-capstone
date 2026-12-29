@@ -1,0 +1,5 @@
+{
+  "checkpoint_sha256": "7fd1fb0ff1e1447105390b22db71c1a495bf65504e24c334921ebd58c966ca2c",
+  "torch_version": "2.14.1+cu130",
+  "gpu": "Tesla T4"
+}

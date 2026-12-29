@@ -1,0 +1,9 @@
+# Tested CPU deployment and ONNX export. Install the PyTorch CPU wheels first.
+ultralytics==8.3.159
+torch==2.6.0
+torchvision==0.21.0
+numpy==2.2.6
+Pillow>=9.5
+PyYAML>=6.0
+onnx==1.17.0
+onnxruntime==1.22.0

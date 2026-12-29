@@ -1,0 +1,29 @@
+{
+  "manifest_sha256": "52d68a058d3dbf478405db0ce9f84d8373fd8050c4e1d42df9e41dd0025e71cc",
+  "checkpoint_sha256": "42a6fb1f76fec6ddd8c2ba87e3b5cd492ebebe90802ce35224e250db238d1fbf",
+  "split": "test",
+  "operating_point": {
+    "confidence": 0.15,
+    "nms": 0.6
+  },
+  "match_iou": 0.5,
+  "ap_confidence_floor": 0.001,
+  "metrics": {
+    "images": 54,
+    "tp": 23,
+    "fp": 73,
+    "fn": 31,
+    "precision": 0.23958333333333334,
+    "recall": 0.42592592592592593,
+    "mask_f1": 0.30666666666666664,
+    "mean_image_mask_iou": 0.3007314910139645,
+    "iou_images": 54,
+    "empty_empty": 0,
+    "coverage_mae_pp": 12.066460503472221,
+    "negative_images": 0,
+    "negative_images_with_false_positives": 0,
+    "negative_image_false_positive_rate": null,
+    "mask_map50": 0.39427401972501114,
+    "mask_map50_95": 0.20543976728309846
+  }
+}

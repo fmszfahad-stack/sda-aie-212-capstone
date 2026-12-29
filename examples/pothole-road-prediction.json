@@ -1,0 +1,23 @@
+{
+  "image": "examples/pothole-road.jpg",
+  "checkpoint_sha256": "42a6fb1f76fec6ddd8c2ba87e3b5cd492ebebe90802ce35224e250db238d1fbf",
+  "count": 1,
+  "image_pixel_coverage_pct": 3.6691176470588234,
+  "detections": [
+    {
+      "class_name": "pothole",
+      "confidence": 0.3185259997844696,
+      "box_xyxy": [
+        328.2536926269531,
+        488.8443298339844,
+        724.0750122070312,
+        674.1612548828125
+      ]
+    }
+  ],
+  "operating_point": {
+    "confidence": 0.15,
+    "nms": 0.6
+  },
+  "overlay": "examples/pothole-road-prediction.jpg"
+}

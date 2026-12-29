@@ -1,0 +1,19 @@
+{
+  "browser": "146.0.7680.80",
+  "runtime": "ONNX Runtime Web WASM, one thread",
+  "warmups": 1,
+  "model_sha256": "5c24db860978b36deb40c32a3e0e4ea8c9f956bfd900c6701efd20989fa31d69",
+  "onnx_bytes": 11582870,
+  "medianInferenceMs": 426.5,
+  "p95InferenceMs": 503,
+  "images": 8,
+  "zeroDetectionTested": true,
+  "invalidRejected": true,
+  "dragDrop": true,
+  "mobile": true,
+  "download": true,
+  "externalRequests": [],
+  "pageErrors": [],
+  "passed": true,
+  "scope": "Pages-ready WASM-only production build tested at a local repository subpath; private image-level fixtures are omitted."
+}
