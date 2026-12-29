@@ -1,0 +1,41 @@
+{
+  "url": "https://fmszfahad-stack.github.io/sda-aie-212-capstone/",
+  "hosted": true,
+  "browser": "146.0.7680.80",
+  "rows": [
+    {
+      "name": "pothole-road",
+      "count": 1,
+      "expectedCount": 1,
+      "coverage": 3.68,
+      "expectedCoverage": 3.6691176470588234,
+      "maxScoreDelta": 0.005525999784469604,
+      "inferenceMs": 508,
+      "passed": true
+    },
+    {
+      "name": "clear-road-false-positive",
+      "count": 1,
+      "expectedCount": 1,
+      "coverage": 0.14,
+      "expectedCoverage": 0.14211998456790123,
+      "maxScoreDelta": 0.00002983057498931463,
+      "inferenceMs": 594,
+      "passed": true
+    },
+    {
+      "name": "clear-road-zero",
+      "count": 0,
+      "expectedCount": 0,
+      "coverage": 0,
+      "expectedCoverage": 0,
+      "maxScoreDelta": 0,
+      "inferenceMs": 454,
+      "passed": true
+    }
+  ],
+  "externalRequests": [],
+  "pageErrors": [],
+  "missing": [],
+  "passed": true
+}

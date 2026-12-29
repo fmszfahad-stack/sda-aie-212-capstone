@@ -1,6 +1,6 @@
 # Release license and redistribution review
 
-Review date: 29 December 2026. Proposed public release is an open-source educational capstone. Publication requires the team's explicit authorization. The selected license is **GNU Affero General Public License version 3 (AGPL-3.0)** for RoadCheck's original corresponding software, training/export scripts and fine-tuned model weights. The separate rights of third-party files remain in effect.
+Review date: 29 December 2026. The public release is an open-source educational capstone, authorized by the team. The selected license is **GNU Affero General Public License version 3 (AGPL-3.0)** for RoadCheck's original corresponding software, training/export scripts and fine-tuned model weights. The separate rights of third-party files remain in effect.
 
 | Component | Verified terms and release treatment |
 |---|---|
@@ -18,4 +18,4 @@ CC BY 4.0 requires attribution, a license link and an indication of modification
 
 ## Decision before publication
 
-The AGPL open-source route is suitable for this educational demonstration if the team authorizes public release of its original code, the ONNX export and the three trained best checkpoints. The underlying Roboflow image-by-image ownership remains unverified and the original images are excluded. The inherited instructor guidance is retained within the existing GitHub fork, with original rights reserved. No commercial license purchase is required for the proposed release under the stated open-source conditions. Final team approval is pending.
+The AGPL open-source route is suitable for this educational demonstration if the team authorizes public release of its original code, the ONNX export and the three trained best checkpoints. The underlying Roboflow image-by-image ownership remains unverified and the original images are excluded. The inherited instructor guidance is retained within the existing GitHub fork, with original rights reserved. No commercial license purchase is required for the proposed release under the stated open-source conditions. The team approved the AGPL-3.0 release.

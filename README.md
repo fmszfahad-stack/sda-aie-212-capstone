@@ -34,7 +34,7 @@ All outputs were produced by the selected checkpoint. The first input is an inde
 
 ## How to run the project
 
-**Browser demonstration.** The intended GitHub Pages URL is https://fmszfahad-stack.github.io/sda-aie-212-capstone/ (publication pending approval). Once live, open it, drop a JPG or PNG road photograph, and inspect the original image beside its overlay. Inference runs inside the visitor's browser, and the result includes count, confidence, pixel coverage and inference time.
+**Browser demonstration.** Open the [live GitHub Pages website](https://fmszfahad-stack.github.io/sda-aie-212-capstone/), drop a JPG or PNG road photograph, and inspect the original image beside its overlay. Inference runs inside the visitor's browser, and the result includes count, confidence, pixel coverage and inference time.
 
 **Run locally with Python, without training.** Clone this team repository, open its root and use Python 3.11. The checkpoints and settings are included in the repository.
 
