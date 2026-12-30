@@ -90,7 +90,15 @@ The exported model measured 11.05 MiB and passed Python/ONNX/browser consistency
 
 Improve training coverage of accurately annotated genuine potholes and background scenes, especially difficult shadows, markings and local road surfaces. The controlled background experiment reduced false alarms, but also lowered independent pothole recall and AP. Future label review and evaluation should investigate this trade-off with new independently collected examples. The capstone model and test sets are frozen.
 
-**Model selection and evaluation protocol.** To strengthen experimental rigor, Model 1 and Model 3 should be compared on a common held-out validation set using predefined performance criteria, including mask mAP50–95 and the false-positive rate. Once model selection and confidence threshold calibration are complete, an independent, untouched test set should be used exclusively to assess the final model before deployment. Since the current experiments used different validation sets and test performance informed the final selection, a fresh independent test set would provide an unbiased estimate of generalization performance.
+**Proposed model selection and evaluation protocol**
+
+| Stage | Method | Outcome |
+| --- | --- | --- |
+| Validation | Compare Model 1 and Model 3 on a common held-out validation set using predefined mask mAP50–95 and false-positive criteria. | Select the model and calibrate its confidence threshold. |
+| Final testing | Evaluate the selected model with fixed settings on an independent, untouched test set. | Measure final segmentation performance and generalization. |
+| Deployment | Export the evaluated model to ONNX and verify prediction consistency. | Deploy the validated model through the web application. |
+
+This protocol would strengthen experimental rigor by reserving test data exclusively for final evaluation. The current experiments used different validation sets, and test performance informed the selection of Model 1. A fresh independent test set would therefore be required to obtain an unbiased estimate of final-model performance.
 
 ---
 
