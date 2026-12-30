@@ -90,7 +90,7 @@ The exported model measured 11.05 MiB and passed Python/ONNX/browser consistency
 
 Improve training coverage of accurately annotated genuine potholes and background scenes, especially difficult shadows, markings and local road surfaces. The controlled background experiment reduced false alarms, but also lowered independent pothole recall and AP. Future label review and evaluation should investigate this trade-off with new independently collected examples. The capstone model and test sets are frozen.
 
-**Model selection and final evaluation.** In a future experiment, compare Model 1 and Model 3 on the same held-out validation set, using a predefined selection metric such as mask mAP50–95 and the false-positive rate. Freeze the chosen model and confidence threshold, then evaluate only that final model on an untouched test set before deployment. In the current project, the validation sets differed and both models' test results informed the final selection, so a new independent test set would be needed for an unbiased final evaluation.
+**Model selection and evaluation protocol.** To strengthen experimental rigor, Model 1 and Model 3 should be compared on a common held-out validation set using predefined performance criteria, including mask mAP50–95 and the false-positive rate. Once model selection and confidence threshold calibration are complete, an independent, untouched test set should be used exclusively to assess the final model before deployment. Since the current experiments used different validation sets and test performance informed the final selection, a fresh independent test set would provide an unbiased estimate of generalization performance.
 
 ---
 
