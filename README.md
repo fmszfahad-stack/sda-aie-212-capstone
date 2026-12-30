@@ -6,7 +6,15 @@ RoadCheck AI takes a road photograph and predicts individual pothole masks. The 
 
 ## Team
 
-Team repository: [sda-aie-212-capstone](https://github.com/fmszfahad-stack/sda-aie-212-capstone). Team member usernames will be added when the group confirms them.
+Team repository: [sda-aie-212-capstone](https://github.com/fmszfahad-stack/sda-aie-212-capstone).
+
+| Team member | GitHub |
+| --- | --- |
+| فهد الزهراني | [fmszfahad-stack](https://github.com/fmszfahad-stack) |
+| عبدالرحمن العامري | [itisabdulrahmann](https://github.com/itisabdulrahmann) |
+| عبدالعزيز البقمي | [aboqami7](https://github.com/aboqami7) |
+| محمد العنزي | [mo7mads-oss](https://github.com/mo7mads-oss) |
+| مستور القرني | [Mastourqa](https://github.com/Mastourqa) |
 
 ## Example
 
